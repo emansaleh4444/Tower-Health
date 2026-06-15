@@ -171,7 +171,7 @@ Kafka defaults in `docker-compose.yml`:
 | `KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR` | `3` | Transaction metadata survives one broker outage |
 | `KAFKA_TRANSACTION_STATE_LOG_MIN_ISR` | `2` | Transaction metadata requires two in-sync replicas |
 
-In simple terms: a broker is a Kafka server, and a replica is a copy of topic data stored on another broker. With three brokers and replication factor 3, each topic partition can have three copies. With minimum in-sync replicas set to 2, the cluster can keep working if one broker goes down.
+In simple terms: a broker is a Kafka server, and a replica is a copy of topic data stored on another broker. With three brokers and replication factor 3, each topic partition can have three copies. With minimum in-sync replicas set to 2 the cluster can keep working if one broker goes down.
 
 Verify Postgres streaming output:
 
